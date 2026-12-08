@@ -1,0 +1,6 @@
+{
+  "name": "FrameLedger — AI Creative Toolkit",
+  "description": "A practical AI-powered creative production toolbox for filmmakers, agencies, and creators that turns reference videos into structured, editable storyboards, continuity profiles, approved visual assets, and portable ZIP handoff packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

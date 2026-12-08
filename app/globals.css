@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@layer base {
+  :root {
+    --font-display: var(--font-plus-jakarta), sans-serif;
+    --font-sans: var(--font-dm-sans), sans-serif;
+    --font-mono: var(--font-jetbrains-mono), monospace;
+    --surface-canvas: #f4f1ec;
+    --surface-card: #ffffff;
+    --surface-subtle: #ebe6de;
+    --border-hairline: #dfd9cf;
+    --ink-primary: #140e0b;
+    --ink-muted: #5d534b;
+    --accent-ember: #c2410c;
+    --accent-ember-bright: #ea580c;
+    --cinema-espresso: #140b07;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, code, pre {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.25rem, env(safe-area-inset-bottom));
+}
+
+/* Hide thin horizontal scrollbars on mobile stage tab rails while preserving touch scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
